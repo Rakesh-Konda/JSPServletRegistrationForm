@@ -58,6 +58,8 @@ public class GetAllUsers extends HttpServlet {
 		} catch (ClassNotFoundException | SQLException e) {
 		
 			e.printStackTrace(); //Trace
+
+			//Editing for checking pull request
 		}
 		
 	}
