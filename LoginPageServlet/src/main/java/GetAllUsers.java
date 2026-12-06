@@ -57,7 +57,7 @@ public class GetAllUsers extends HttpServlet {
 			
 		} catch (ClassNotFoundException | SQLException e) {
 		
-			e.printStackTrace();
+			e.printStackTrace(); //Trace
 		}
 		
 	}
